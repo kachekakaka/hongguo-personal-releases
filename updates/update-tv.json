@@ -3,12 +3,12 @@
   "channel": "android-personal",
   "flavor": "tv",
   "packageName": "io.github.jackotom.hongguo.android.personal.tv",
-  "versionCode": 172,
-  "versionName": "0.13.30-HG037",
+  "versionCode": 173,
+  "versionName": "0.13.30-HG040",
   "minSdk": 26,
-  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG037/Hongguo-TV-0.13.30-HG037.apk",
-  "size": 8745561,
-  "sha256": "41c6d79b628aece2c52cf3703fc4983f76d4d58d571d35a8a619edcfb3b544ef",
-  "notes": "HG-037 个人专属应用内更新基准版：\n- 安卓手机版、普通电视版、老电视原生版切换为正式兼容签名包，沿用原有本机私章无损覆盖升级，完整保留账号、收藏、观看历史与离线下载。\n- 接入个人公开仓独立更新通道（5 路镜像与直连自动切换、SHA-256 完整性与同私章指纹校验、老电视原生版自动按 32/64 位芯片拉取精简包）。\n- 本版本覆盖安装完成后，后续所有更新均可直接在应用内完成。\n",
-  "publishedAt": "2026-12-24T04:01:35.084Z"
+  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG040/Hongguo-TV-0.13.30-HG040.apk",
+  "size": 8757133,
+  "sha256": "f42b266a9e2009102e39b488f4406a67b837a444503376b9d68857668506cbac",
+  "notes": "HG-040 安卓三端同步升级（手机 / 普通电视 / 老电视原生版）：\n1. 修复离线下载点击底部剧名无剧情简介的问题：新下载自动保存简介，旧离线视频优先本地库补全并在手机端按需后台补拉，离线简介抽屉新增「剧集详情 ›」一键直达；\n2. 手机下载页观看进度支持收藏集号兜底，延续 HG-039 仿红果底部放大进度条、竖屏右滑返回/左滑进详情与下载页智能续播；\n3. 普通电视与老电视原生版同步收编 HG-038 切画质/切后台续播加固与本地视频跨清晰度免流量复用，三端同私章无损覆盖保留全部资料。\n",
+  "publishedAt": "2026-12-24T12:04:16.621Z"
 }

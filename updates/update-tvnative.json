@@ -3,24 +3,24 @@
   "channel": "android-personal",
   "flavor": "tvnative",
   "packageName": "io.github.jackotom.hongguo.android.personal.tvnative",
-  "versionCode": 57,
-  "versionName": "0.1.53-HG037",
+  "versionCode": 58,
+  "versionName": "0.1.53-HG040",
   "minSdk": 21,
-  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG037/Hongguo-TV-Native-0.1.53-HG037.apk",
-  "size": 95626519,
-  "sha256": "76d90555e3a476c14ae84c8552407ce4a761ccc25517468ac35044bc103969b9",
+  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG040/Hongguo-TV-Native-0.1.53-HG040.apk",
+  "size": 95636006,
+  "sha256": "45a81ca156a4099ddb520118a05f0c0166526654e51e093b6796e0d130e8d82b",
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG037/Hongguo-TV-Native-0.1.53-HG037-arm64-v8a.apk",
-      "size": 28287000,
-      "sha256": "fe54752978d6ddd260896356085f70e61d84b730879e9ad4ae4256d603a8c8a8"
+      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG040/Hongguo-TV-Native-0.1.53-HG040-arm64-v8a.apk",
+      "size": 28296480,
+      "sha256": "5cd3d5822e320bfea1556a2520d79dbfe694d563335ca8f169719eb55338eafd"
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG037/Hongguo-TV-Native-0.1.53-HG037-armeabi-v7a.apk",
-      "size": 28079801,
-      "sha256": "0fb057a7631eeab410977ebf2d74f930df51bf30611d633ec1d0bbe04b4a4163"
+      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG040/Hongguo-TV-Native-0.1.53-HG040-armeabi-v7a.apk",
+      "size": 28089283,
+      "sha256": "012aad30e163297f7d588802ce90fead039846dc21e2512dcfadec595eee4eae"
     }
   },
-  "notes": "HG-037 个人专属应用内更新基准版：\n- 安卓手机版、普通电视版、老电视原生版切换为正式兼容签名包，沿用原有本机私章无损覆盖升级，完整保留账号、收藏、观看历史与离线下载。\n- 接入个人公开仓独立更新通道（5 路镜像与直连自动切换、SHA-256 完整性与同私章指纹校验、老电视原生版自动按 32/64 位芯片拉取精简包）。\n- 本版本覆盖安装完成后，后续所有更新均可直接在应用内完成。\n",
-  "publishedAt": "2026-12-24T04:01:48.209Z"
+  "notes": "HG-040 安卓三端同步升级（手机 / 普通电视 / 老电视原生版）：\n1. 修复离线下载点击底部剧名无剧情简介的问题：新下载自动保存简介，旧离线视频优先本地库补全并在手机端按需后台补拉，离线简介抽屉新增「剧集详情 ›」一键直达；\n2. 手机下载页观看进度支持收藏集号兜底，延续 HG-039 仿红果底部放大进度条、竖屏右滑返回/左滑进详情与下载页智能续播；\n3. 普通电视与老电视原生版同步收编 HG-038 切画质/切后台续播加固与本地视频跨清晰度免流量复用，三端同私章无损覆盖保留全部资料。\n",
+  "publishedAt": "2026-12-24T12:04:19.613Z"
 }

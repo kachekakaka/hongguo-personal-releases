@@ -3,12 +3,12 @@
   "channel": "android-personal",
   "flavor": "phone",
   "packageName": "io.github.jackotom.hongguo.android.personal",
-  "versionCode": 186,
-  "versionName": "0.13.30-HG041",
+  "versionCode": 187,
+  "versionName": "0.13.30-HG042",
   "minSdk": 26,
-  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG041/Hongguo-Phone-0.13.30-HG041.apk",
-  "size": 8770257,
-  "sha256": "1ea3ccce1b9f1fef9ed0b370b381d5edbcf44eed0b2e8ebe059162767ffafed5",
-  "notes": "HG-041 安卓三端更新：\n1. 取源抗故障加固：DNS 优先轮询 IPv4（纯 IPv6 自动回退）并开启同域名多 IP 自动故障转移，新增可播编码守卫跳过纯 bytevc2 备用线路并保留主线路瞬态超时异常，修复《无限列车》等剧集在 5G/双栈网络批量下载偶发误报「暂时没有符合所选画质的片源」。\n2. 播放与下载画质优化：在线播放遇明确无 1080p 跳过冗余重查直落 720p；下载选 1080p 且全线路确认无 1080p 时仅当前集优先复用已有 720p 播放缓存或回落下载 720p（守住 720p 底线、如实标示 720P，下一集照常优先 1080p）。\n3. 加密 MP4 极速解密：重构为 512 KB 内存滑窗分块解密与单 Cipher 复用，显著加快批量下载与缓存落盘速度。\n保持同私章无损覆盖安装，完整保留账号、收藏、历史与离线下载。\n",
-  "publishedAt": "2026-12-24T13:15:57.567Z"
+  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG042/Hongguo-Phone-0.13.30-HG042.apk",
+  "size": 8773761,
+  "sha256": "2927df9df59047a4881a89b3c08c59ce9375826164d564ef4e177013af4d28ed",
+  "notes": "HG-042 三端同步更新（同私章无损覆盖，保留全部账号、收藏、观看历史与离线下载）：\n1. 老电视与通用解码加固：源头探测硬件解码上限（1080p 老电视自动避开超宽 HEVC 改硬解 720p，正常 1080p/4K/手选 1080p 与离线下载不受影响）；Android 6.0 覆盖超时/报错/未首帧退播反 ANR 且 1080p 异常先退 720p；libVLC 低负载减负与后台销毁；Media3/libVLC 隐藏底层画面并新增「Media3 防花屏 (TextureView)」模式；系统播放器不支持倍速时精准保持 1× 并一次性提示切 Media3。\n2. 切集提速与在途播放缓存复用：前台直接接力后台正在预取的同集播放缓存；换集改异步写进度与后台修剪；补齐 Media3/libVLC 连播预读、播放缓存租约保护与跨集热复用。\n3. 手机体验修复：修复画中画（PiP）小窗自动连播下一集与锁屏停播/解锁恢复；修复 300+ 长尾老收藏在手机播放页因 183 条截断误显「追剧」的问题。\n4. 电视画面旋转切换：新增「竖屏 / 横屏」手动切换按钮（默认横屏，覆盖系统/Media3/libVLC 顶栏及设置/剧集操作，兼容固定横屏 HDMI 复位与窄竖屏紧凑控制栏）。\n",
+  "publishedAt": "2026-12-24T15:24:09.395Z"
 }

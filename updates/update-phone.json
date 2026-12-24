@@ -3,12 +3,12 @@
   "channel": "android-personal",
   "flavor": "phone",
   "packageName": "io.github.jackotom.hongguo.android.personal",
-  "versionCode": 185,
-  "versionName": "0.13.30-HG040",
+  "versionCode": 186,
+  "versionName": "0.13.30-HG041",
   "minSdk": 26,
-  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG040/Hongguo-Phone-0.13.30-HG040.apk",
-  "size": 8766297,
-  "sha256": "65ffef214eb3cc38feb3879ba53aba9c3552a1b839eaedad48222ee2e6b7fd8d",
-  "notes": "HG-040 安卓三端同步升级（手机 / 普通电视 / 老电视原生版）：\n1. 修复离线下载点击底部剧名无剧情简介的问题：新下载自动保存简介，旧离线视频优先本地库补全并在手机端按需后台补拉，离线简介抽屉新增「剧集详情 ›」一键直达；\n2. 手机下载页观看进度支持收藏集号兜底，延续 HG-039 仿红果底部放大进度条、竖屏右滑返回/左滑进详情与下载页智能续播；\n3. 普通电视与老电视原生版同步收编 HG-038 切画质/切后台续播加固与本地视频跨清晰度免流量复用，三端同私章无损覆盖保留全部资料。\n",
-  "publishedAt": "2026-12-24T12:04:16.176Z"
+  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG041/Hongguo-Phone-0.13.30-HG041.apk",
+  "size": 8770257,
+  "sha256": "1ea3ccce1b9f1fef9ed0b370b381d5edbcf44eed0b2e8ebe059162767ffafed5",
+  "notes": "HG-041 安卓三端更新：\n1. 取源抗故障加固：DNS 优先轮询 IPv4（纯 IPv6 自动回退）并开启同域名多 IP 自动故障转移，新增可播编码守卫跳过纯 bytevc2 备用线路并保留主线路瞬态超时异常，修复《无限列车》等剧集在 5G/双栈网络批量下载偶发误报「暂时没有符合所选画质的片源」。\n2. 播放与下载画质优化：在线播放遇明确无 1080p 跳过冗余重查直落 720p；下载选 1080p 且全线路确认无 1080p 时仅当前集优先复用已有 720p 播放缓存或回落下载 720p（守住 720p 底线、如实标示 720P，下一集照常优先 1080p）。\n3. 加密 MP4 极速解密：重构为 512 KB 内存滑窗分块解密与单 Cipher 复用，显著加快批量下载与缓存落盘速度。\n保持同私章无损覆盖安装，完整保留账号、收藏、历史与离线下载。\n",
+  "publishedAt": "2026-12-24T13:15:57.567Z"
 }

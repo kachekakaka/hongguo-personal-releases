@@ -3,24 +3,24 @@
   "channel": "android-personal",
   "flavor": "tvnative",
   "packageName": "io.github.jackotom.hongguo.android.personal.tvnative",
-  "versionCode": 58,
-  "versionName": "0.1.53-HG040",
+  "versionCode": 59,
+  "versionName": "0.1.53-HG041",
   "minSdk": 21,
-  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG040/Hongguo-TV-Native-0.1.53-HG040.apk",
-  "size": 95636006,
-  "sha256": "45a81ca156a4099ddb520118a05f0c0166526654e51e093b6796e0d130e8d82b",
+  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG041/Hongguo-TV-Native-0.1.53-HG041.apk",
+  "size": 95639858,
+  "sha256": "d6e34807deb8ccdd8361542dda57f8c9702158db85bb8585d5c674a23a51aef1",
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG040/Hongguo-TV-Native-0.1.53-HG040-arm64-v8a.apk",
-      "size": 28296480,
-      "sha256": "5cd3d5822e320bfea1556a2520d79dbfe694d563335ca8f169719eb55338eafd"
+      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG041/Hongguo-TV-Native-0.1.53-HG041-arm64-v8a.apk",
+      "size": 28300331,
+      "sha256": "5d778e6d4103110367cab621b68ca9484a8a5cbf5f724f8aeeaf768e3c6bbf76"
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG040/Hongguo-TV-Native-0.1.53-HG040-armeabi-v7a.apk",
-      "size": 28089283,
-      "sha256": "012aad30e163297f7d588802ce90fead039846dc21e2512dcfadec595eee4eae"
+      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG041/Hongguo-TV-Native-0.1.53-HG041-armeabi-v7a.apk",
+      "size": 28093133,
+      "sha256": "cfbc75a89b225438ecab32a01d4a490e9b2258010834a2b50e84babfc78fd1a9"
     }
   },
-  "notes": "HG-040 安卓三端同步升级（手机 / 普通电视 / 老电视原生版）：\n1. 修复离线下载点击底部剧名无剧情简介的问题：新下载自动保存简介，旧离线视频优先本地库补全并在手机端按需后台补拉，离线简介抽屉新增「剧集详情 ›」一键直达；\n2. 手机下载页观看进度支持收藏集号兜底，延续 HG-039 仿红果底部放大进度条、竖屏右滑返回/左滑进详情与下载页智能续播；\n3. 普通电视与老电视原生版同步收编 HG-038 切画质/切后台续播加固与本地视频跨清晰度免流量复用，三端同私章无损覆盖保留全部资料。\n",
-  "publishedAt": "2026-12-24T12:04:19.613Z"
+  "notes": "HG-041 安卓三端更新：\n1. 取源抗故障加固：DNS 优先轮询 IPv4（纯 IPv6 自动回退）并开启同域名多 IP 自动故障转移，新增可播编码守卫跳过纯 bytevc2 备用线路并保留主线路瞬态超时异常，修复《无限列车》等剧集在 5G/双栈网络批量下载偶发误报「暂时没有符合所选画质的片源」。\n2. 播放与下载画质优化：在线播放遇明确无 1080p 跳过冗余重查直落 720p；下载选 1080p 且全线路确认无 1080p 时仅当前集优先复用已有 720p 播放缓存或回落下载 720p（守住 720p 底线、如实标示 720P，下一集照常优先 1080p）。\n3. 加密 MP4 极速解密：重构为 512 KB 内存滑窗分块解密与单 Cipher 复用，显著加快批量下载与缓存落盘速度。\n保持同私章无损覆盖安装，完整保留账号、收藏、历史与离线下载。\n",
+  "publishedAt": "2026-12-24T13:16:01.087Z"
 }

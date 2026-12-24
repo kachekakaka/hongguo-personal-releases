@@ -3,24 +3,24 @@
   "channel": "android-personal",
   "flavor": "tvnative",
   "packageName": "io.github.jackotom.hongguo.android.personal.tvnative",
-  "versionCode": 60,
-  "versionName": "0.1.53-HG042",
+  "versionCode": 61,
+  "versionName": "0.1.53-HG043",
   "minSdk": 21,
-  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG042/Hongguo-TV-Native-0.1.53-HG042.apk",
-  "size": 95651652,
-  "sha256": "370813992eb017de8d50f470ced907902c40dc006391e0f2f2f383eaf1c2afaa",
+  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG043/Hongguo-TV-Native-0.1.53-HG043.apk",
+  "size": 95652174,
+  "sha256": "116ecd7156a60ad2d02480847803347cc0704cfe37113e36708301f1b3512706",
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG042/Hongguo-TV-Native-0.1.53-HG042-arm64-v8a.apk",
-      "size": 28312123,
-      "sha256": "51a777ba1edc6f9dd8e550df22474c71f6ba8b72f53dc28b483dafe4775f0745"
+      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG043/Hongguo-TV-Native-0.1.53-HG043-arm64-v8a.apk",
+      "size": 28312654,
+      "sha256": "ed3327512e0c219e8a6654188a0b9d6f80aa4967cee62bfca5ef39d9e93c9595"
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG042/Hongguo-TV-Native-0.1.53-HG042-armeabi-v7a.apk",
-      "size": 28104927,
-      "sha256": "7c702270091b02d90af125fe6c954082b7e677033e06e8c745b3a198651628d6"
+      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG043/Hongguo-TV-Native-0.1.53-HG043-armeabi-v7a.apk",
+      "size": 28105459,
+      "sha256": "d5f2c830dd255f07218bce6a94f49dc9439bec7088fbded390b81428a4f2a8ee"
     }
   },
-  "notes": "HG-042 三端同步更新（同私章无损覆盖，保留全部账号、收藏、观看历史与离线下载）：\n1. 老电视与通用解码加固：源头探测硬件解码上限（1080p 老电视自动避开超宽 HEVC 改硬解 720p，正常 1080p/4K/手选 1080p 与离线下载不受影响）；Android 6.0 覆盖超时/报错/未首帧退播反 ANR 且 1080p 异常先退 720p；libVLC 低负载减负与后台销毁；Media3/libVLC 隐藏底层画面并新增「Media3 防花屏 (TextureView)」模式；系统播放器不支持倍速时精准保持 1× 并一次性提示切 Media3。\n2. 切集提速与在途播放缓存复用：前台直接接力后台正在预取的同集播放缓存；换集改异步写进度与后台修剪；补齐 Media3/libVLC 连播预读、播放缓存租约保护与跨集热复用。\n3. 手机体验修复：修复画中画（PiP）小窗自动连播下一集与锁屏停播/解锁恢复；修复 300+ 长尾老收藏在手机播放页因 183 条截断误显「追剧」的问题。\n4. 电视画面旋转切换：新增「竖屏 / 横屏」手动切换按钮（默认横屏，覆盖系统/Media3/libVLC 顶栏及设置/剧集操作，兼容固定横屏 HDMI 复位与窄竖屏紧凑控制栏）。\n",
-  "publishedAt": "2026-12-24T15:24:22.815Z"
+  "notes": "红果老电视原生版 0.1.53-HG043 更新说明：\n1. 默认清晰度升级为「1080p 及以上」（老版本默认「自动」的设备升级后自动平滑切为 1080p；手动选过 720p 的保持不变，升级后如再手动切回自动也会记住）。\n2. 修复退出再进同一集仍重复下载：在 Android 6.0 等老系统补充 MediaExtractor 视频尺寸读取与同槽位播放缓存命中兜底，降档复进复用本地 720p 缓存，并将并发预扣空间从 96 MiB 降至 24 MiB 减少单集淘汰。\n3. 补齐后 2 集后台预读与缓冲进度提示：播放与预读改走 App 优先共享取源队列，自动连播时按低优先级后台预读后 2 集并在控制栏显示「第 X 集已就绪」，切集自动恢复 1080p 目标清晰度并优化「正在缓冲」文案。\n4. 保持同私章无损覆盖安装，完整保留账号、收藏、观看历史与离线下载。\n",
+  "publishedAt": "2026-12-24T17:30:08.964Z"
 }

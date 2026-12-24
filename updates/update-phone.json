@@ -3,12 +3,12 @@
   "channel": "android-personal",
   "flavor": "phone",
   "packageName": "io.github.jackotom.hongguo.android.personal",
-  "versionCode": 183,
-  "versionName": "0.13.30-HG038",
+  "versionCode": 184,
+  "versionName": "0.13.30-HG039",
   "minSdk": 26,
-  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG038/Hongguo-Phone-0.13.30-HG038.apk",
-  "size": 8759113,
-  "sha256": "c8b18fe71c41ac996e9163372e98d908008ea70072ebb4100ff7a7eb5809a6c2",
-  "notes": "HG-038 手机版正式更新（保留同私章，账号、收藏、历史与离线下载全保留）：\n1. 默认清晰度升级为 1080p（旧默认「自动」平滑升级，保留手选 720p），取消手机端 10 秒慢速自动降级，无 1080p 仅单集临时回落 720p；\n2. 移除竖屏播放主画面底部多余技术信息行，画面更清爽；\n3. 修复切换清晰度后再切后台回前台偶发从 00:00 重播的问题；\n4. 播放缓存迁入应用私有持久目录并扩至 1 GB、默认关闭退出自动清理（按单集最近观看逐集淘汰），并打通离线下载与播放缓存跨清晰度达标免流量复用；\n5. 修复详情页底部抽屉（批量下载、播放设置、公开剧评）被底栏遮挡，以及悬浮胶囊与追剧页编辑栏在大字号下与底栏重叠的问题。\n",
-  "publishedAt": "2026-12-24T07:04:53.078Z"
+  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG039/Hongguo-Phone-0.13.30-HG039.apk",
+  "size": 8763961,
+  "sha256": "aebdbdb458da801ea0f2b67dea250ab1ef5b184efe1e70a1b2d0737f5bc1c151",
+  "notes": "HG-039 手机端体验升级：\n1. 底部进度条升级为宽热区自绘放大进度条，竖屏放下即划 1:1 调进度并弹出大字预览，修复时间末位裁切；\n2. 竖屏视频画面改为右滑返回上一页、左滑直达本剧详情页（同季回跳零重刷），横屏保留画面快进；\n3. 下载页「已缓存 / 下载中」新增看到第几集展示、智能「续播第 X 集」主按钮、已看集高亮与超 30 集自动分段，并支持一键进入剧集详情页。\n",
+  "publishedAt": "2026-12-24T11:37:38.200Z"
 }

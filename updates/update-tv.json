@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "channel": "android-personal",
+  "flavor": "tv",
+  "packageName": "io.github.jackotom.hongguo.android.personal.tv",
+  "versionCode": 172,
+  "versionName": "0.13.30-HG037",
+  "minSdk": 26,
+  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG037/Hongguo-TV-0.13.30-HG037.apk",
+  "size": 8745561,
+  "sha256": "41c6d79b628aece2c52cf3703fc4983f76d4d58d571d35a8a619edcfb3b544ef",
+  "notes": "HG-037 个人专属应用内更新基准版：\n- 安卓手机版、普通电视版、老电视原生版切换为正式兼容签名包，沿用原有本机私章无损覆盖升级，完整保留账号、收藏、观看历史与离线下载。\n- 接入个人公开仓独立更新通道（5 路镜像与直连自动切换、SHA-256 完整性与同私章指纹校验、老电视原生版自动按 32/64 位芯片拉取精简包）。\n- 本版本覆盖安装完成后，后续所有更新均可直接在应用内完成。\n",
+  "publishedAt": "2026-12-24T04:01:35.084Z"
+}

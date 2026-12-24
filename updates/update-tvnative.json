@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "channel": "android-personal",
+  "flavor": "tvnative",
+  "packageName": "io.github.jackotom.hongguo.android.personal.tvnative",
+  "versionCode": 57,
+  "versionName": "0.1.53-HG037",
+  "minSdk": 21,
+  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG037/Hongguo-TV-Native-0.1.53-HG037.apk",
+  "size": 95626519,
+  "sha256": "76d90555e3a476c14ae84c8552407ce4a761ccc25517468ac35044bc103969b9",
+  "abis": {
+    "arm64-v8a": {
+      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG037/Hongguo-TV-Native-0.1.53-HG037-arm64-v8a.apk",
+      "size": 28287000,
+      "sha256": "fe54752978d6ddd260896356085f70e61d84b730879e9ad4ae4256d603a8c8a8"
+    },
+    "armeabi-v7a": {
+      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG037/Hongguo-TV-Native-0.1.53-HG037-armeabi-v7a.apk",
+      "size": 28079801,
+      "sha256": "0fb057a7631eeab410977ebf2d74f930df51bf30611d633ec1d0bbe04b4a4163"
+    }
+  },
+  "notes": "HG-037 个人专属应用内更新基准版：\n- 安卓手机版、普通电视版、老电视原生版切换为正式兼容签名包，沿用原有本机私章无损覆盖升级，完整保留账号、收藏、观看历史与离线下载。\n- 接入个人公开仓独立更新通道（5 路镜像与直连自动切换、SHA-256 完整性与同私章指纹校验、老电视原生版自动按 32/64 位芯片拉取精简包）。\n- 本版本覆盖安装完成后，后续所有更新均可直接在应用内完成。\n",
+  "publishedAt": "2026-12-24T04:01:48.209Z"
+}

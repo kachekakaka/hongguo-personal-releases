@@ -3,12 +3,12 @@
   "channel": "android-personal",
   "flavor": "phone",
   "packageName": "io.github.jackotom.hongguo.android.personal",
-  "versionCode": 182,
-  "versionName": "0.13.30-HG037",
+  "versionCode": 183,
+  "versionName": "0.13.30-HG038",
   "minSdk": 26,
-  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG037/Hongguo-Phone-0.13.30-HG037.apk",
-  "size": 8753721,
-  "sha256": "bc5dcd3e6ad48af45314d2ffedb04ecb14275e0d255e9d713feef70e1ec0179d",
-  "notes": "HG-037 个人专属应用内更新基准版：\n- 安卓手机版、普通电视版、老电视原生版切换为正式兼容签名包，沿用原有本机私章无损覆盖升级，完整保留账号、收藏、观看历史与离线下载。\n- 接入个人公开仓独立更新通道（5 路镜像与直连自动切换、SHA-256 完整性与同私章指纹校验、老电视原生版自动按 32/64 位芯片拉取精简包）。\n- 本版本覆盖安装完成后，后续所有更新均可直接在应用内完成。\n",
-  "publishedAt": "2026-12-24T04:01:32.942Z"
+  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG038/Hongguo-Phone-0.13.30-HG038.apk",
+  "size": 8759113,
+  "sha256": "c8b18fe71c41ac996e9163372e98d908008ea70072ebb4100ff7a7eb5809a6c2",
+  "notes": "HG-038 手机版正式更新（保留同私章，账号、收藏、历史与离线下载全保留）：\n1. 默认清晰度升级为 1080p（旧默认「自动」平滑升级，保留手选 720p），取消手机端 10 秒慢速自动降级，无 1080p 仅单集临时回落 720p；\n2. 移除竖屏播放主画面底部多余技术信息行，画面更清爽；\n3. 修复切换清晰度后再切后台回前台偶发从 00:00 重播的问题；\n4. 播放缓存迁入应用私有持久目录并扩至 1 GB、默认关闭退出自动清理（按单集最近观看逐集淘汰），并打通离线下载与播放缓存跨清晰度达标免流量复用；\n5. 修复详情页底部抽屉（批量下载、播放设置、公开剧评）被底栏遮挡，以及悬浮胶囊与追剧页编辑栏在大字号下与底栏重叠的问题。\n",
+  "publishedAt": "2026-12-24T07:04:53.078Z"
 }

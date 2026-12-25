@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "channel": "windows-personal",
+  "platform": "win32",
+  "arch": "x64",
+  "appId": "local.hongguo.personal",
+  "buildCode": 44,
+  "versionName": "9.4.0-HG044",
+  "exeUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v9.4.0-HG044/Hongguo-Windows-9.4.0-HG044-portable.exe",
+  "size": 198128527,
+  "sha256": "c469945c91856580ccb170f218238d420ca332b77ef565db0c0183fda96c6ada",
+  "notes": "HG-044（9.4.0-HG044）Windows 便携版个人专属远程更新首版：\n- 接入个人专属远程更新通道（5 路国内镜像与 GitHub 直连自动容灾，彻底隔离上游，保留上游公告移除与单源红果限制）\n- 支持应用内自动/手动检查更新、流式下载并经 SHA-256 与 Windows PE 文件头完整性校验\n- 确认重启后先落盘剧库/设置并过活跃任务门控，再由后台脚本留存 .bak 备份后原地替换同名便携 EXE 并自动重启（失败自动回滚 .bak，全程保留 data 资料与桌面快捷方式）\n- 同步支持代理设置跟随与设置页直接查看版本状态/一键重启安装\n",
+  "publishedAt": "2026-12-25T02:36:13.735Z"
+}

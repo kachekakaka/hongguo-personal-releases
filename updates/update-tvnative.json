@@ -3,24 +3,24 @@
   "channel": "android-personal",
   "flavor": "tvnative",
   "packageName": "io.github.jackotom.hongguo.android.personal.tvnative",
-  "versionCode": 61,
-  "versionName": "0.1.53-HG043",
+  "versionCode": 62,
+  "versionName": "0.1.53-HG046",
   "minSdk": 21,
-  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG043/Hongguo-TV-Native-0.1.53-HG043.apk",
-  "size": 95652174,
-  "sha256": "116ecd7156a60ad2d02480847803347cc0704cfe37113e36708301f1b3512706",
+  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG046/Hongguo-TV-Native-0.1.53-HG046.apk",
+  "size": 95655660,
+  "sha256": "ade669123b446905a428794c88a9468b14a3226e4bc8ba8324288803f51eb43b",
   "abis": {
     "arm64-v8a": {
-      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG043/Hongguo-TV-Native-0.1.53-HG043-arm64-v8a.apk",
-      "size": 28312654,
-      "sha256": "ed3327512e0c219e8a6654188a0b9d6f80aa4967cee62bfca5ef39d9e93c9595"
+      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG046/Hongguo-TV-Native-0.1.53-HG046-arm64-v8a.apk",
+      "size": 28316136,
+      "sha256": "3ec01e1224b77b50fb94c6aa406e2f52b3ad19866f26a3874649f95d4e8c090f"
     },
     "armeabi-v7a": {
-      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG043/Hongguo-TV-Native-0.1.53-HG043-armeabi-v7a.apk",
-      "size": 28105459,
-      "sha256": "d5f2c830dd255f07218bce6a94f49dc9439bec7088fbded390b81428a4f2a8ee"
+      "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.1.53-HG046/Hongguo-TV-Native-0.1.53-HG046-armeabi-v7a.apk",
+      "size": 28108940,
+      "sha256": "463de0f33b19f1ef94e109e75de4c26845f19048caab36ce001846a25070cd2d"
     }
   },
-  "notes": "红果老电视原生版 0.1.53-HG043 更新说明：\n1. 默认清晰度升级为「1080p 及以上」（老版本默认「自动」的设备升级后自动平滑切为 1080p；手动选过 720p 的保持不变，升级后如再手动切回自动也会记住）。\n2. 修复退出再进同一集仍重复下载：在 Android 6.0 等老系统补充 MediaExtractor 视频尺寸读取与同槽位播放缓存命中兜底，降档复进复用本地 720p 缓存，并将并发预扣空间从 96 MiB 降至 24 MiB 减少单集淘汰。\n3. 补齐后 2 集后台预读与缓冲进度提示：播放与预读改走 App 优先共享取源队列，自动连播时按低优先级后台预读后 2 集并在控制栏显示「第 X 集已就绪」，切集自动恢复 1080p 目标清晰度并优化「正在缓冲」文案。\n4. 保持同私章无损覆盖安装，完整保留账号、收藏、观看历史与离线下载。\n",
-  "publishedAt": "2026-12-24T17:30:08.964Z"
+  "notes": "HG-046 安卓三端（手机版 / 普通电视版 / 老电视原生版）更新说明：\n\n1. 根治官网扫码登录频繁被误踢下线：仅在服务端明确确认会话失效（HTTP 401/403、明确未登录错误或空账号）时清理凭据并切换回游客剧库；断网看离线下载、切 Wi-Fi/5G 闪断、DNS/TLS 超时或服务端 5xx/429 一律保留本地登录态与磁盘凭据，联网后自动复核恢复。\n2. 续期凭据自动落盘与防并发退出复活：验活收到官网下发的新 Set-Cookie 或昵称更新时自动加密写回（写盘失败带脏标记补写），退出后不阻塞立即重新扫码。\n3. 官网登录与云同步全链路抗网络波动：官网通道接入国内 DoH 竞速抗 Fake-IP 与双栈 IPv4 优先排序，云同步与设备注册通道同步启用 IPv4 优先（纯 IPv6 自动回退）。\n4. 云端验权区分网络抖动与明确拒绝：网络临时未连通时保留登录并清晰提示，联网后点「立即同步」可自动恢复同步；保持同私章无损覆盖安装，原有账号、收藏、观看记录与离线下载全保留。\n",
+  "publishedAt": "2026-12-26T15:53:37.208Z"
 }

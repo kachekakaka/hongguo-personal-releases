@@ -3,12 +3,12 @@
   "channel": "android-personal",
   "flavor": "phone",
   "packageName": "io.github.jackotom.hongguo.android.personal",
-  "versionCode": 189,
-  "versionName": "0.13.30-HG047",
+  "versionCode": 190,
+  "versionName": "0.13.30-HG048",
   "minSdk": 26,
-  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG047/Hongguo-Phone-0.13.30-HG047.apk",
-  "size": 8778533,
-  "sha256": "aeb73605fd9e532419114d43fa613e3b60f50d0240ea55c0431fa9969fc99960",
-  "notes": "HG-047 手机播放页体验优化：\n1. 横屏点一下呼出的顶部菜单栏新增红果同款「正中当前时间 + 右上角电量与电池图标」（平时随菜单自动收起不挡画面）；竖屏看剧同步保留透明白字手机顶部状态栏（清屏、锁屏、横屏时自动隐藏）。\n2. 修复竖屏点击「全屏观看」旋转后需再点第二次才切出横屏菜单的问题，点一次即可一步直达。\n（保持同私章无损覆盖安装，保留全部账号、收藏、观看历史与离线下载。）",
-  "publishedAt": "2026-12-29T03:34:33.144Z"
+  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG048/Hongguo-Phone-0.13.30-HG048.apk",
+  "size": 8778681,
+  "sha256": "af7e1f8375e9334bb5a8c8a5f73e5f4d67ec1194f991f3ffdd91d4ed29bfbef6",
+  "notes": "HG-048 手机播放页体验优化与闪退热修复：\n1. 修复 HG-047 进入播放页与切换横屏时的空指针闪退问题（已在 Android 15 实播验证）。\n2. 横屏点一下呼出的顶部菜单栏新增红果同款「正中当前时间 + 右上角电量与电池图标」（平时随菜单自动收起不挡画面）；竖屏看剧同步保留透明白字手机顶部状态栏（清屏、锁屏、横屏时自动隐藏）。\n3. 修复竖屏点击「全屏观看」旋转后需再点第二次才切出横屏菜单的问题，点一次即可一步直达。\n（保持同私章无损覆盖安装，保留全部账号、收藏、观看历史与离线下载。）",
+  "publishedAt": "2026-12-29T04:15:34.301Z"
 }

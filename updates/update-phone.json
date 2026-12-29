@@ -3,12 +3,12 @@
   "channel": "android-personal",
   "flavor": "phone",
   "packageName": "io.github.jackotom.hongguo.android.personal",
-  "versionCode": 188,
-  "versionName": "0.13.30-HG046",
+  "versionCode": 189,
+  "versionName": "0.13.30-HG047",
   "minSdk": 26,
-  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG046/Hongguo-Phone-0.13.30-HG046.apk",
-  "size": 8776297,
-  "sha256": "69036a98cdc8f2240d0339fb1946b23e948817a39e8167553a9be5b0cb1ec467",
-  "notes": "HG-046 安卓三端（手机版 / 普通电视版 / 老电视原生版）更新说明：\n\n1. 根治官网扫码登录频繁被误踢下线：仅在服务端明确确认会话失效（HTTP 401/403、明确未登录错误或空账号）时清理凭据并切换回游客剧库；断网看离线下载、切 Wi-Fi/5G 闪断、DNS/TLS 超时或服务端 5xx/429 一律保留本地登录态与磁盘凭据，联网后自动复核恢复。\n2. 续期凭据自动落盘与防并发退出复活：验活收到官网下发的新 Set-Cookie 或昵称更新时自动加密写回（写盘失败带脏标记补写），退出后不阻塞立即重新扫码。\n3. 官网登录与云同步全链路抗网络波动：官网通道接入国内 DoH 竞速抗 Fake-IP 与双栈 IPv4 优先排序，云同步与设备注册通道同步启用 IPv4 优先（纯 IPv6 自动回退）。\n4. 云端验权区分网络抖动与明确拒绝：网络临时未连通时保留登录并清晰提示，联网后点「立即同步」可自动恢复同步；保持同私章无损覆盖安装，原有账号、收藏、观看记录与离线下载全保留。\n",
-  "publishedAt": "2026-12-26T15:53:33.703Z"
+  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG047/Hongguo-Phone-0.13.30-HG047.apk",
+  "size": 8778533,
+  "sha256": "aeb73605fd9e532419114d43fa613e3b60f50d0240ea55c0431fa9969fc99960",
+  "notes": "HG-047 手机播放页体验优化：\n1. 横屏点一下呼出的顶部菜单栏新增红果同款「正中当前时间 + 右上角电量与电池图标」（平时随菜单自动收起不挡画面）；竖屏看剧同步保留透明白字手机顶部状态栏（清屏、锁屏、横屏时自动隐藏）。\n2. 修复竖屏点击「全屏观看」旋转后需再点第二次才切出横屏菜单的问题，点一次即可一步直达。\n（保持同私章无损覆盖安装，保留全部账号、收藏、观看历史与离线下载。）",
+  "publishedAt": "2026-12-29T03:34:33.144Z"
 }

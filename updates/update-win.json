@@ -4,11 +4,11 @@
   "platform": "win32",
   "arch": "x64",
   "appId": "local.hongguo.personal",
-  "buildCode": 44,
-  "versionName": "9.4.0-HG044",
-  "exeUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v9.4.0-HG044/Hongguo-Windows-9.4.0-HG044-portable.exe",
-  "size": 198128527,
-  "sha256": "c469945c91856580ccb170f218238d420ca332b77ef565db0c0183fda96c6ada",
-  "notes": "HG-044（9.4.0-HG044）Windows 便携版个人专属远程更新首版：\n- 接入个人专属远程更新通道（5 路国内镜像与 GitHub 直连自动容灾，彻底隔离上游，保留上游公告移除与单源红果限制）\n- 支持应用内自动/手动检查更新、流式下载并经 SHA-256 与 Windows PE 文件头完整性校验\n- 确认重启后先落盘剧库/设置并过活跃任务门控，再由后台脚本留存 .bak 备份后原地替换同名便携 EXE 并自动重启（失败自动回滚 .bak，全程保留 data 资料与桌面快捷方式）\n- 同步支持代理设置跟随与设置页直接查看版本状态/一键重启安装\n",
-  "publishedAt": "2026-12-25T02:36:13.735Z"
+  "buildCode": 47,
+  "versionName": "9.4.0-HG050",
+  "exeUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v9.4.0-HG050/Hongguo-Windows-9.4.0-HG050-portable.exe",
+  "size": 198155399,
+  "sha256": "2a41a11ff3b9538a6ee31c9a64901cb25042f8d17543c7f2769276584c52bb6a",
+  "notes": "红果个人专用版 Windows 便携版 9.4.0-HG050：\n- 导航与追剧全面重构：精简为 4 格主导航（发现 / 搜索 / 追剧 / 下载 + 设置），横屏 64px 小按钮侧边栏；「追剧」改为吸顶极简两行顶栏 + 3:4 大海报卡片墙，自动合并本机与全量云端历史/收藏（突破 50 部限制并支持缓存瞬开），支持页内秒搜、0 命中一键去全网搜、账号收进弹窗及收藏直点续播。\n- 播放体验升级：移除常驻播放页，点卡片或下载已完成集直接全窗隐藏侧栏沉浸续播，退出即卸载（画中画保活）；选集、更多选项、热评、投屏与切剧全浮窗化；竖屏遇 16:9 横屏片源自动提供「全屏观看」切横屏。\n- 网络、画质与登录稳固：默认 1080p 在线播放与下载保底，官网登录续期落盘与断网防误踢、直连 IPv4 优先多 IP 容灾及下载目录安全校核。\n- 原地替换同名 EXE，完整保留 data 目录内的账号、收藏、观看历史与离线下载记录。\n",
+  "publishedAt": "2027-01-01T16:45:14.159Z"
 }

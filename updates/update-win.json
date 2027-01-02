@@ -4,11 +4,11 @@
   "platform": "win32",
   "arch": "x64",
   "appId": "local.hongguo.personal",
-  "buildCode": 47,
-  "versionName": "9.4.0-HG050",
-  "exeUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v9.4.0-HG050/Hongguo-Windows-9.4.0-HG050-portable.exe",
-  "size": 198155399,
-  "sha256": "2a41a11ff3b9538a6ee31c9a64901cb25042f8d17543c7f2769276584c52bb6a",
-  "notes": "红果个人专用版 Windows 便携版 9.4.0-HG050：\n- 导航与追剧全面重构：精简为 4 格主导航（发现 / 搜索 / 追剧 / 下载 + 设置），横屏 64px 小按钮侧边栏；「追剧」改为吸顶极简两行顶栏 + 3:4 大海报卡片墙，自动合并本机与全量云端历史/收藏（突破 50 部限制并支持缓存瞬开），支持页内秒搜、0 命中一键去全网搜、账号收进弹窗及收藏直点续播。\n- 播放体验升级：移除常驻播放页，点卡片或下载已完成集直接全窗隐藏侧栏沉浸续播，退出即卸载（画中画保活）；选集、更多选项、热评、投屏与切剧全浮窗化；竖屏遇 16:9 横屏片源自动提供「全屏观看」切横屏。\n- 网络、画质与登录稳固：默认 1080p 在线播放与下载保底，官网登录续期落盘与断网防误踢、直连 IPv4 优先多 IP 容灾及下载目录安全校核。\n- 原地替换同名 EXE，完整保留 data 目录内的账号、收藏、观看历史与离线下载记录。\n",
-  "publishedAt": "2027-01-01T16:45:14.159Z"
+  "buildCode": 48,
+  "versionName": "9.4.0-HG051",
+  "exeUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v9.4.0-HG051/Hongguo-Windows-9.4.0-HG051-portable.exe",
+  "size": 198162506,
+  "sha256": "aae67a8e095caac8e4f572e33f4b9bbf192a7c51a5a9fc32b8d180b3052ea7c8",
+  "notes": "红果个人专用版 Windows 便携版 9.4.0-HG051（Build 48）：\n- 融入式无白条外框（保留 Win11 圆角阴影与贴边缩放，浏览页无边框同底色拖拽条，播放/沉浸页通透到顶且右上黑玻璃窗口键随 HUD/清屏淡隐）\n- 横竖屏播放页顶栏统一直接提供一键「置顶」；播放期保持 0px 全窗画面并支持左边缘划出 64px 侧边栏，按 Esc 优先收起不退播\n- 界面重整为五格一级导航（首页 / 追剧 / 下载 / 工具箱 / 设置），统一可自动隐藏侧边栏，红果账号置顶「设置」，「工具箱」收纳沉浸刷剧/摇一摇/链接解析\n- 首页先看 4 榜官方真实 TOP 50 热播排行与热度（3 倍提速 + 分类静默预热 0ms 切榜），点海报 0ms 秒进内嵌作品页\n- 新增前端界面轻量热更新底座（经 SHA-256 校验，支持后续 1 秒热刷新与异常自动回滚）\n- 原地替换同名 EXE，完整保留 data 目录内的账号、收藏、观看历史与下载记录。\n",
+  "publishedAt": "2027-01-02T15:28:20.655Z"
 }

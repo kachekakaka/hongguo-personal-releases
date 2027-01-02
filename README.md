@@ -6,3 +6,4 @@
 - 安卓普通电视版清单：`updates/update-tv.json`
 - 安卓老电视原生版清单：`updates/update-tvnative.json`
 - Windows 便携版清单：`updates/update-win.json`
+- Windows 便携版界面热更新清单：`updates/update-win-ui.json`

@@ -3,12 +3,12 @@
   "channel": "android-personal",
   "flavor": "tv",
   "packageName": "io.github.jackotom.hongguo.android.personal.tv",
-  "versionCode": 176,
-  "versionName": "0.13.30-HG046",
+  "versionCode": 177,
+  "versionName": "0.13.30-HG047",
   "minSdk": 26,
-  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG046/Hongguo-TV-0.13.30-HG046.apk",
-  "size": 8776101,
-  "sha256": "1d9d6c441017a7277fdb28403a4af406cbb4a17cec1b84a3a56b63f4cf7a0d0f",
-  "notes": "HG-046 安卓三端（手机版 / 普通电视版 / 老电视原生版）更新说明：\n\n1. 根治官网扫码登录频繁被误踢下线：仅在服务端明确确认会话失效（HTTP 401/403、明确未登录错误或空账号）时清理凭据并切换回游客剧库；断网看离线下载、切 Wi-Fi/5G 闪断、DNS/TLS 超时或服务端 5xx/429 一律保留本地登录态与磁盘凭据，联网后自动复核恢复。\n2. 续期凭据自动落盘与防并发退出复活：验活收到官网下发的新 Set-Cookie 或昵称更新时自动加密写回（写盘失败带脏标记补写），退出后不阻塞立即重新扫码。\n3. 官网登录与云同步全链路抗网络波动：官网通道接入国内 DoH 竞速抗 Fake-IP 与双栈 IPv4 优先排序，云同步与设备注册通道同步启用 IPv4 优先（纯 IPv6 自动回退）。\n4. 云端验权区分网络抖动与明确拒绝：网络临时未连通时保留登录并清晰提示，联网后点「立即同步」可自动恢复同步；保持同私章无损覆盖安装，原有账号、收藏、观看记录与离线下载全保留。\n",
-  "publishedAt": "2026-12-26T15:53:34.213Z"
+  "apkUrl": "https://github.com/kachekakaka/hongguo-personal-releases/releases/download/v0.13.30-HG047/Hongguo-TV-0.13.30-HG047.apk",
+  "size": 8780421,
+  "sha256": "4d81333e2384856be3bb10251dd5753d63a692872708685fae343c4030456ae1",
+  "notes": "红果个人专用版安卓三端更新（手机 0.13.30-HG050 / 普通电视 0.13.30-HG047 / 老电视原生版 0.1.53-HG047）：\n- 排行榜单页扩容至官方真实 TOP 50（老电视首屏 50+ 部），加载提速约 3 倍并展示真实热度\n- 手机版与普通电视版新增独立单线程静默预热其余 3 榜，2 分钟内切换榜单 0ms 秒开，退后台或进详情立即取消不抢带宽\n- 保持同私章无损覆盖安装，完整保留全部账号、收藏、观看历史与离线下载。\n",
+  "publishedAt": "2027-01-02T15:31:16.794Z"
 }
